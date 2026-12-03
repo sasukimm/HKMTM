@@ -1,0 +1,25 @@
+{
+  "name": "星夢千禧：香江經理人",
+  "short_name": "星夢千禧",
+  "description": "香港千禧年代（2000-2002）娛樂圈經理人模擬經營遊戲",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#06050d",
+  "theme_color": "#06050d",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
